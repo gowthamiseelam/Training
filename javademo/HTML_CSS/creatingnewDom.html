@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function handler(){
+            /*let h1Element=document.createElement("h1");
+            h1Element.innerText ="The dynamic header";
+
+            var getcontainer=document.querySelector("#container");
+            getcontainer.appendChild(h1Element);
+            
+        }*/
+
+        var username=document.querySelector("#txtUsername");
+        console.log(username.value);
+
+
+
+        }
+    </script>
+</head>
+<body>
+    Username:
+    <input type="text" id="txtUsername">
+    <div id="container"></div>
+    <button onclick="handler()">click me!</button>
+
+    
+</body>
+</html>

@@ -1,0 +1,22 @@
+ input{
+            border: 2px solid red ;
+            background-color: lightpink;
+        }
+        .special{
+            border: 2px solid black;
+            background-color: lightyellow;
+        }
+        #first{
+            background-color:lightgreen ;
+        }
+
+        div p{
+            color: purple;
+            font-weight: bold;
+        }
+
+        div>p{
+            font-size: 20px;
+            color :red
+
+        }

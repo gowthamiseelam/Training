@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var x=10;
+        console.log("The value of x is: ", x);
+        let p;
+        console.log("The value of p is: ", p); 
+        p=20;
+        function Test(){
+            var y=20;
+            var x=30; //local variable
+            console.log("The value of x inside function is: ", x);
+        
+        }
+        console.log("The value of x is: ", x);
+        function greet(greeting){
+            console.log(greeting +" Sumeet !");
+        }
+        greet("Hello");
+        Test();
+        //let is block level scoped variable
+        if(true){
+            let z=30;
+            console.log("The value of z is: ", z);
+        }
+
+        var i=10;
+        i="Hello";
+        i=true;
+        i=["BMD","CSE"];
+
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

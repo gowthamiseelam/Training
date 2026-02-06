@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="Getposts.js"></script>
+    <script>
+        /*var thePromise=fetchPosts();
+        thePromise.then(function(){   //promise can be accesssed using .then method
+            console.log("Resolved!")
+
+        },function(){
+            console.log("Rejected!") //fetch api is responsible for callback in this case 
+        },
+
+        );*/
+
+        var promise=fetchPosts();
+        promise
+        .then((response)=>{
+            if(response.ok){
+                return response.json();
+            }else{
+                throw new Error("Something went wrong!");
+            }
+            
+        })
+        .then(function(post){
+            console.log(post);
+        })
+
+        .catch(function(err){
+            console.log(err.message);
+        });
+        //fetch only fails only when we are not connected to network->offline appn and games etc displayed the cached data 
+
+    </script>
+</head>
+<body>
+
+
+    
+</body>
+</html>

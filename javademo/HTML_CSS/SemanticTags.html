@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"/>
+    <style>
+       div p:nth-child(2){
+        color: red;
+        border: 2px solid black;
+       }
+       button:disabled{
+        background-color: grey;
+        color:black;
+        cursor:not-allowed
+       }
+       button{
+        background-color: lightgrey;
+        color:black;
+        cursor:pointer;
+       }
+
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>
+            This is page header!!
+        </h1>
+    </header>
+    <main>
+        <div>
+            <p>This is the first paragraph inside a div element.</p>
+        </div>
+
+        <article>
+            <section >
+                <input type="text" class="special" id="first">
+                <input type="text" class="special">
+                <input type="text" class="special">
+                <input type="text">
+                <input type="text" >
+                <input type="button" value="submit 👍" style="border:2px solid blue; background-color:pink;">
+
+            </section>
+            <nav>
+                <a href="hello.html">Hello Page</a>
+            </nav>
+            <br>
+            <section class="special">
+                <header>
+                    <h1>Introduction to semantic tags </h1>
+                </header>
+                <div>This is div tag giving more info about article </div>
+            </section>
+
+        </article>
+
+        <div>
+            <p>This is a paragraph inside a div element.</p>
+        </div>
+        <button disabled>disabled  </button>
+        <button>Enabled  👍</button>
+        <nav>
+            <a href="https://www.google.com/">Google</a>
+            <a href="https://www.geeksforgeeks.org/">GeekForGeeks</a>
+            <a href="https://www.github.com/">GitHub</a>
+            <a href="https://stackoverflow.com/">StackOverflow</a>
+        </nav>
+        
+
+
+    </main>
+    
+</body>
+</html>

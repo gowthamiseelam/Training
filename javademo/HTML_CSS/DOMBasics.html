@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function init(){
+            var thHeader=document.getElementById("theHeader"); //get element by ID is function of document object which comes from host 
+            thHeader.innerHTML="Dynamic header!";
+
+        }
+        function changePara(){
+            var paraa=document .getElementById("para");
+            console.log(paraa.innerText);
+            paraa.innerHTML="Changed paragraph!";   
+           
+        }
+
+        
+    </script>
+</head>
+<body>
+    <header><h1 id="theHeader"> The heading!</h1></header>
+    <button onclick="init()">Click to change heading!  </button>
+
+    <p id="para"> This is paragraph !!</p>
+    <button onclick="changePara()"> Click to change paragraph! </button>
+
+    
+</body>
+</html>

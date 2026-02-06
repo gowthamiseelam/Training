@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        function init(){
+            /*var allDivs=document.getElementsByTagName("div");
+
+            for(let index=0;index<allDivs.length;index++){
+                console.log(allDivs[index].innerText);
+
+                allDivs[index].style.border="2px solid blue";
+                allDivs[index].style.margin="10px";
+                allDivs[index].style.padding="10px";
+            }*/ 
+
+            var divs=document.getElementsByClassName("language");
+            console.log("Total divs with language class: ", divs.length);
+            var libs =document.getElementsByClassName("library");
+            console.log("Total divs with library class: ", libs.length);
+
+            var divv=querySelector(".library");
+            
+
+        }
+    </script>
+</head>
+<body onload="init()">
+    <div class = "language">HTML5</div>
+    <div class = "language" >CSS3</div>
+    <div class ="language">JAVASCRIPT</div>
+    <div class="library">SPRINGBOOT</div>
+    
+</body>
+</html>
